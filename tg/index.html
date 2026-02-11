@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<title>Tony Garage</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- FLOATING WHATSAPP -->
+<a class="whatsapp" href="https://wa.me/971547545557" target="_blank">WhatsApp</a>
+
+<!-- LANGUAGE FLOATING BUTTON -->
+<button class="lang-float" onclick="toggleLang()">AR | EN</button>
+
+
+<!-- HERO -->
+
+<header class="hero">
+ 
+
+  <!-- LOGO -->
+  <img src="images/logo.png" class="logo" alt="Tony Garage Logo">
+
+  <!-- TITLE -->
+  <h1 class="hero-title">
+    <span class="tony">TONY</span>
+    <span class="garage">GARAGE</span>
+  </h1>
+
+  <!-- DESCRIPTION -->
+  <p class="about-brief"
+     data-en="Tony Garage is a professional auto repair center in UAE, Sharjah Industrial Area. We provide mechanical, body repair and car care services using modern equipment and expert technicians."
+     data-ar="توني كراج هو مركز صيانة سيارات احترافي في الإمارات – الشارقة المنطقة الصناعية. نقدم خدمات ميكانيك، بودي كراج وتنظيف سيارات بأحدث المعدات وعلى يد خبراء مختصين.">
+  </p>
+
+  <!-- ACTION BUTTONS -->
+  
+<div class="top-actions">
+    <button class="action-btn"
+        onclick="openMap()"
+        data-en="Find Us"
+        data-ar="موقعنا">
+</button>
+
+<button class="action-btn"
+        onclick="goToProcess()"
+        data-en="Our Process"
+        data-ar="آلية العمل">
+</button>
+
+<button class="action-btn"
+        onclick="scrollToServices()"
+        data-en="Our Services"
+        data-ar="خدماتنا">
+</button>
+
+<button class="action-btn"
+        onclick="goToTips()"
+        data-en="Car Care Tips"
+        data-ar="نصائحنا للتعامل مع السيارة">
+</button>
+
+
+  </div>
+
+</header>
+
+
+  <!-- ACTIONS -->
+  
+
+<!-- ================= process ================= -->
+<section id="process" class="process-section">
+
+  <h2 class="section-title"
+      data-en="Our Working Process"
+      data-ar="طريقة عملنا">
+  </h2>
+
+  <p class="process-description"
+     data-en="At Tony Garage, we use live camera technology to give our clients full transparency during the repair process."
+     data-ar="في توني كراج نستخدم تقنية الكاميرا المباشرة لمنح عملائنا شفافية كاملة أثناء تصليح سياراتهم.">
+  </p>
+   <div id="processContent" class="process-grid">
+
+   <div class="process-card">
+  <img src="images/steps/step1.jpg">
+  <h4 data-en="Vehicle Check-In" data-ar="استلام السيارة"></h4>
+  <p data-en="The car is received and prepared for inspection."
+     data-ar="يتم استلام السيارة وتجهيزها لعملية الفحص."></p>
+</div>
+
+
+
+    <div class="process-card">
+  <img src="images/steps/step2.jpg">
+      <h4 data-en="Live Camera Installation" data-ar="تركيب كاميرا مباشرة"></h4>
+      <p data-en="A secure live camera is installed inside the vehicle so the client can watch the repair in real time."
+         data-ar="نقوم بتركيب كاميرا آمنة داخل السيارة ليتمكن العميل من مشاهدة التصليح مباشرة."></p>
+    </div>
+
+    <div class="process-card">
+  <img src="images/steps/step3.jpg">
+      <h4 data-en="Advanced Diagnostics" data-ar="تشخيص متقدم"></h4>
+      <p data-en="Our technicians perform full diagnostics using advanced tools."
+         data-ar="يقوم الفنيون بتشخيص كامل باستخدام أجهزة متطورة."></p>
+    </div>
+
+    <div class="process-card">
+  <img src="images/steps/step4.jpg">
+      <h4 data-en="Repair & Maintenance" data-ar="التصليح والصيانة"></h4>
+      <p data-en="All repairs are done step by step while the client watches live."
+         data-ar="يتم تنفيذ جميع أعمال التصليح خطوة بخطوة مع بث مباشر للعميل."></p>
+    </div>
+
+    <div class="process-card">
+  <img src="images/steps/step5.jpg">
+      <h4 data-en="Quality Control" data-ar="فحص الجودة"></h4>
+      <p data-en="Final inspection to ensure safety, quality and performance."
+         data-ar="فحص نهائي للتأكد من السلامة والجودة والأداء."></p>
+    </div>
+
+    <div class="process-card">
+  <img src="images/steps/step6.jpg">
+      <h4 data-en="Vehicle Delivery" data-ar="تسليم السيارة"></h4>
+      <p data-en="The vehicle is delivered in perfect condition with full confidence."
+         data-ar="تسليم السيارة بأفضل حالة مع ثقة كاملة."></p>
+    </div>
+
+  </div>
+
+  <div class="process-full-text"
+       data-en="At Tony Garage, transparency and trust come first. With our live camera system, you can watch exactly what happens to your car during the repair process. No hidden work, no surprises, just professional service and complete peace of mind."
+       data-ar="في توني كراج نضع الشفافية والثقة في المقام الأول. من خلال نظام الكاميرا المباشرة يمكنك مشاهدة كل ما يحدث لسيارتك أثناء التصليح بدون أي أعمال مخفية أو مفاجآت، فقط خدمة احترافية وراحة بال كاملة.">
+  </div>
+
+
+</section>
+
+
+<!-- ================= SERVICES ================= -->
+<section id="services" class="services">
+
+  
+<h2 class="section-title" data-en="Our Services" data-ar="خدماتنا"></h2>
+
+  <!-- TABS -->
+  <div class="service-tabs">
+   
+<button class="tab-btn active"
+        onclick="openService('mechanical', this)"
+        data-en="Mechanical"
+        data-ar="ميكانيك">
+</button>
+
+<button class="tab-btn"
+        onclick="openService('body', this)"
+        data-en="Body Repair"
+        data-ar="بودي كراج">
+</button>
+
+<button class="tab-btn"
+        onclick="openService('cleaning', this)"
+        data-en="Cleaning"
+        data-ar="تنظيف">
+</button>
+</div>
+
+  <!-- MECHANICAL 8 -->
+ <div class="service-content" id="mechanical">
+  <div class="service-grid">
+
+    <div class="service-card">
+      <img src="images/engine.jpg">
+      <h4 data-en="Engine Repair" data-ar="تصليح المحرك"></h4>
+      <p data-en="Advanced engine diagnostics and repair. Restoring power, efficiency and reliability."
+         data-ar="تشخيص وإصلاح أعطال المحرك باستخدام أجهزة متطورة لإعادة القوة والكفاءة والاعتمادية."></p>
+    </div>
+
+    <div class="service-card">
+      <img src="images/brake.jpg">
+      <h4 data-en="Brake System" data-ar="نظام الفرامل"></h4>
+      <p data-en="Brake pads, discs and fluid replacement for maximum safety and control."
+         data-ar="تبديل فحمات وأقراص وزيت الفرامل لضمان أعلى مستوى أمان وتحكم."></p>
+    </div>
+
+    <div class="service-card">
+      <img src="images/transmission.jpg">
+      <h4 data-en="Transmission Repair" data-ar="تصليح الجير"></h4>
+      <p data-en="Automatic and manual gearbox repair with smooth and precise shifting."
+         data-ar="تصليح جير أوتوماتيك ويدوي مع تبديل سلس ودقيق."></p>
+    </div>
+
+    <div class="service-card">
+      <img src="images/suspension.jpg">
+      <h4 data-en="Suspension System" data-ar="نظام التعليق"></h4>
+      <p data-en="Shock absorbers and suspension repair for comfort and road stability."
+         data-ar="تصليح المساعدات ونظام التعليق لتحسين الراحة وثبات السيارة."></p>
+    </div>
+
+    <div class="service-card">
+      <img src="images/ac.jpg">
+      <h4 data-en="AC Repair" data-ar="تصليح المكيف"></h4>
+      <p data-en="Air conditioning diagnostics, gas refill and cooling performance check."
+         data-ar="فحص وتصليح مكيف السيارة وتعبئة الغاز لضمان تبريد قوي."></p>
+    </div>
+
+    <div class="service-card">
+      <img src="images/electrical.jpg">
+      <h4 data-en="Electrical System" data-ar="النظام الكهربائي"></h4>
+      <p data-en="Complete electrical troubleshooting including sensors and wiring."
+         data-ar="تشخيص وتصليح كامل للنظام الكهربائي والحساسات والأسلاك."></p>
+    </div>
+
+    <div class="service-card">
+      <img src="images/oil.jpg">
+      <h4 data-en="Oil Change" data-ar="تغيير الزيت"></h4>
+      <p data-en="Premium oil and filter replacement to protect engine life."
+         data-ar="تغيير زيت وفلتر عالي الجودة لحماية المحرك وإطالة عمره."></p>
+    </div>
+
+    <div class="service-card">
+      <img src="images/diagnostic.jpg">
+      <h4 data-en="Computer Diagnostics" data-ar="فحص كمبيوتر"></h4>
+      <p data-en="Advanced computer diagnostics to detect faults quickly and accurately."
+         data-ar="فحص كمبيوتر متطور لاكتشاف الأعطال بسرعة ودقة عالية."></p>
+    </div>
+
+  </div>
+</div>
+
+
+  <!-- BODY 6 -->
+<div class="service-content" id="body">
+  <div class="service-grid">
+
+    <div class="service-card">
+      <img src="images/painting.jpg">
+      <h4 data-en="Car Painting" data-ar="دهان سيارات"></h4>
+      <p data-en="Professional car painting with factory-level finishing."
+         data-ar="دهان احترافي للسيارات بجودة عالية ولمسة نهائية ممتازة."></p>
+    </div>
+
+    <div class="service-card">
+      <img src="images/dent.jpg">
+      <h4 data-en="Dent & Scratch Repair" data-ar="تصليح الصدمات والخدوش"></h4>
+      <p data-en="Removing dents and scratches to restore original body shape."
+         data-ar="إزالة الصدمات والخدوش وإعادة شكل السيارة الأصلي."></p>
+    </div>
+
+    <div class="service-card">
+      <img src="images/chassis.jpg">
+      <h4 data-en="Chassis Repair" data-ar="تصليح الشاصي"></h4>
+      <p data-en="Frame alignment and structural repair for safety."
+         data-ar="تصليح وضبط الشاصي للحفاظ على سلامة الهيكل."></p>
+    </div>
+
+    <div class="service-card">
+      <img src="images/polish.jpg">
+      <h4 data-en="Polishing" data-ar="تلميع السيارة"></h4>
+      <p data-en="Exterior polishing and paint protection services."
+         data-ar="تلميع خارجي وحماية الطلاء لإطلالة لامعة."></p>
+    </div>
+
+    <div class="service-card">
+      <img src="images/bumper.jpg">
+      <h4 data-en="Bumper Repair" data-ar="تصليح الصدام"></h4>
+      <p data-en="Front and rear bumper repair and restoration."
+         data-ar="تصليح وترميم الصدام الأمامي والخلفي."></p>
+    </div>
+
+    <div class="service-card">
+      <img src="images/rust.jpg">
+      <h4 data-en="Rust Treatment" data-ar="معالجة الصدأ"></h4>
+      <p data-en="Rust removal and body protection against corrosion."
+         data-ar="إزالة الصدأ ومعالجة الهيكل لمنع التآكل."></p>
+    </div>
+
+  </div>
+</div>
+
+
+  <!-- CLEANING 3 -->
+<div class="service-content" id="cleaning">
+  <div class="service-grid">
+
+    <div class="service-card">
+      <img src="images/interior.jpg">
+      <h4 data-en="Interior Cleaning" data-ar="تنظيف داخلي"></h4>
+      <p data-en="Deep interior cleaning and sanitizing."
+         data-ar="تنظيف داخلي عميق وتعقيم كامل للمقصورة."></p>
+    </div>
+
+    <div class="service-card">
+      <img src="images/exterior.jpg">
+      <h4 data-en="Exterior Wash" data-ar="غسيل خارجي"></h4>
+      <p data-en="Complete exterior wash and body protection."
+         data-ar="غسيل خارجي كامل وحماية للهيكل."></p>
+    </div>
+
+    <div class="service-card">
+      <img src="images/detailing.jpg">
+      <h4 data-en="Full Detailing" data-ar="تفصيل كامل"></h4>
+      <p data-en="Complete interior and exterior detailing service."
+         data-ar="تفصيل داخلي وخارجي شامل ليعود كالجديد."></p>
+    </div>
+
+  </div>
+</div>
+
+
+</section>
+
+<!-- ================= BRANDS ================= -->
+<section class="brands">
+
+
+  <h2 data-en="Some Brands We Service" data-ar=" بعض العلامات التي نخدمها "></h2>
+
+  <div class="brands-grid">
+    <img src="images/brands/toyota.png">
+    <img src="images/brands/nissan.png">
+    <img src="images/brands/bmw.png">
+    <img src="images/brands/mercedes.png">
+    <img src="images/brands/audi.png">
+    <img src="images/brands/ford.png">
+    <img src="images/brands/chevrolet.png">
+    <img src="images/brands/honda.png">
+    <img src="images/brands/lexus.png">
+    <img src="images/brands/jeep.png">
+    <img src="images/brands/porsche.png">
+    <img src="images/brands/kia.png">
+    <img src="images/brands/hyundai.png">
+    <img src="images/brands/mazda.png">
+    <img src="images/brands/volkswagen.png">
+    <img src="images/brands/mitsubishi.png">
+    <img src="images/brands/mazda.png">
+    <img src="images/brands/peugeot.png">
+    <img src="images/brands/renault.png">
+    <img src="images/brands/gmc.png">
+  </div>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

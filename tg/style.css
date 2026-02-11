@@ -1,0 +1,396 @@
+/* ================== RESET ================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #000;
+  color: #fff;
+}
+
+/* ================== WHATSAPP ================== */
+.whatsapp {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #25D366;
+  color: #fff;
+  padding: 12px 18px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: bold;
+  z-index: 999;
+}
+
+/* ================== HERO ================== */
+.hero {
+  height: 100vh;
+  position: relative;
+  text-align: center;
+  padding-top: 80px;
+  overflow: hidden;
+  background:
+    linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.85)),
+    url("images/hero.jpg") center / cover no-repeat;
+}
+
+.hero * {
+  position: relative;
+  z-index: 2;
+}
+
+.logo {
+  width: 380px;
+  margin-bottom: 15px;
+  animation: fadeUp 1s ease;
+}
+
+.hero-title {
+  font-size: 64px;
+  margin-top: 15px;
+}
+
+.tony {
+  color: red;
+}
+
+.garage {
+  color: white;
+}
+
+.about-brief {
+  max-width: 800px;
+  margin: 20px auto;
+  color: #ccc;
+}
+
+.top-actions {
+  margin-top: 25px;
+}
+
+.action-btn {
+  background: red;
+  border: none;
+  color: white;
+  padding: 12px 25px;
+  margin: 5px;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.action-btn:hover {
+  transform: scale(1.07);
+}
+
+/* ================== SERVICES ================== */
+.services {
+  padding: 80px 20px;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 36px;
+  color: red;
+}
+
+/* TABS */
+.service-tabs {
+  text-align: center;
+  margin: 30px 0;
+}
+
+.tab-btn {
+  background: transparent;
+  color: white;
+  border: 1px solid red;
+  padding: 12px 30px;
+  margin: 5px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.tab-btn.active,
+.tab-btn:hover {
+  background: red;
+}
+
+/* SERVICE CONTENT */
+.service-content {
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  transform: translateY(30px);
+  transition: 0.8s ease;
+}
+
+.service-content.active {
+  max-height: 3000px;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* GRID */
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+  gap: 25px;
+}
+
+/* CARD */
+.service-card {
+  background: #111;
+  border-radius: 15px;
+  overflow: hidden;
+  opacity: 0;
+  transform: translateY(40px);
+  transition: 0.6s ease;
+}
+
+.service-content.active .service-card {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.service-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.service-card h4 {
+  color: red;
+  padding: 10px;
+}
+
+.service-card p {
+  padding: 0 10px 15px;
+  color: #ccc;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+}
+
+/* ================== PROCESS ================== */
+.process-section {
+  padding: 100px 20px;
+  background:
+    linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.9)),
+    url("images/process-bg.jpg") center/cover no-repeat;
+  text-align: center;
+  display: none;
+}
+
+.process-description {
+  max-width: 800px;
+  margin: 0 auto 50px;
+  color: #ccc;
+  font-size: 18px;
+}
+
+.process-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+.process-card {
+  background: rgba(0,0,0,0.6);
+  border-radius: 16px;
+  padding: 18px;
+  transition: 0.3s;
+}
+
+.process-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 0 25px rgba(255,0,0,0.3);
+}
+
+.process-card img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 12px;
+}
+
+.process-card h4 {
+  margin: 8px 0;
+  font-size: 16px;
+}
+
+.process-card p {
+  font-size: 14px;
+  color: #ddd;
+  line-height: 1.5;
+}
+
+.process-full-text {
+  margin-top: 60px;
+  font-size: 18px;
+  color: #ddd;
+  line-height: 1.9;
+}
+
+/* ================== BRANDS ================== */
+.brands {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.brands-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px,1fr));
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.brands-grid img {
+  max-width: 100px;
+  margin: auto;
+  opacity: 0.7;
+  transition: 0.3s;
+}
+
+.brands-grid img:hover {
+  opacity: 1;
+  transform: scale(1.1);
+}
+
+/* ================== ANIMATIONS ================== */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/* ================== LANGUAGE TOGGLE ================== */
+.lang-toggle {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: transparent;
+  border: 2px solid red;
+  color: white;
+  padding: 8px 18px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+  z-index: 5;
+}
+
+.lang-toggle:hover {
+  background: red;
+}
+/* ================== LANGUAGE FLOAT BUTTON ================== */
+.lang-float {
+  position: fixed;
+  bottom: 80px; /* فوق زر واتساب */
+  right: 20px;
+  background: red;
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 50px;
+  font-weight: bold;
+  cursor: pointer;
+  z-index: 999;
+  box-shadow: 0 6px 18px rgba(255,0,0,0.4);
+  transition: 0.3s;
+}
+
+.lang-float:hover {
+  transform: scale(1.1);
+  background: darkred;
+}
+/* ================== HERO POWER EFFECTS ================== */
+
+/* Glowing title */
+.hero-title {
+  font-size: 68px;
+  font-weight: 900;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  animation: titlePulse 4s infinite ease-in-out;
+}
+
+/* TONY glow */
+.hero-title .tony {
+  color: #ff0000;
+  text-shadow:
+    0 0 10px rgba(255,0,0,0.6),
+    0 0 20px rgba(255,0,0,0.6),
+    0 0 40px rgba(255,0,0,0.4);
+}
+
+/* GARAGE clean white glow */
+.hero-title .garage {
+  color: #ffffff;
+  text-shadow:
+    0 0 8px rgba(255,255,255,0.4);
+}
+
+/* Pulse animation */
+@keyframes titlePulse {
+  0% {
+    text-shadow: 0 0 10px rgba(255,0,0,0.3);
+  }
+  50% {
+    text-shadow:
+      0 0 20px rgba(255,0,0,0.6),
+      0 0 40px rgba(255,0,0,0.4);
+  }
+  100% {
+    text-shadow: 0 0 10px rgba(255,0,0,0.3);
+  }
+}
+/* ================== HERO LIGHT MOTION ================== */
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 20% 30%, rgba(255,0,0,0.25), transparent 40%),
+    radial-gradient(circle at 80% 70%, rgba(255,255,255,0.12), transparent 45%);
+  animation: heroLights 10s infinite alternate ease-in-out;
+  z-index: 1;
+}
+
+@keyframes heroLights {
+  0% {
+    opacity: 0.4;
+    transform: scale(1);
+  }
+  100% {
+    opacity: 0.8;
+    transform: scale(1.1);
+  }
+}
+
+/* ================== LOGO FLOAT ================== */
+.logo {
+  animation: logoFloat 4s ease-in-out infinite;
+}
+
+@keyframes logoFloat {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
